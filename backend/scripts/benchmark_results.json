@@ -1,0 +1,23 @@
+{
+  "textPipeline": [
+    {
+      "query": "Who is the HOD of Computer Engineering?",
+      "latencyMs": 2271.7765,
+      "pipelineBreakdown": {
+        "total": "2272ms"
+      },
+      "answerLengthChars": 282,
+      "audioSizeKB": "314.33"
+    },
+    {
+      "query": "What is the placement record?",
+      "latencyMs": 2244.8941,
+      "pipelineBreakdown": {
+        "total": "2245ms"
+      },
+      "answerLengthChars": 373,
+      "audioSizeKB": "408.21"
+    }
+  ],
+  "voicePipeline": "Skipped - Invalid audio file"
+}
