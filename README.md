@@ -1,5 +1,7 @@
 # RAG-Based Multilingual Voice Assistant
 
+> Real time multilingual voice assistant for college
+
 An end-to-end, real-time multilingual Retrieval-Augmented Generation (RAG) voice assistant and admin content management portal built with **Node.js**, **Express**, **MongoDB**, **React 19**, **Groq Whisper (STT)**, **Cohere Embeddings**, **Groq LLM**, and **ElevenLabs (TTS)**.
 
 ## Features
